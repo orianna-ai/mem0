@@ -129,6 +129,39 @@ export default function ApiKeysPage() {
 
   return (
     <div className="space-y-4">
+      <div
+        style={{
+          background: "#fef3c7",
+          border: "1px solid #d97706",
+          borderRadius: "6px",
+          padding: "12px 16px",
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "space-between",
+        }}
+      >
+        <div>
+          <p style={{ color: "#92400e", fontWeight: 600, fontSize: "14px" }}>
+            Rotate your keys regularly
+          </p>
+          <p style={{ color: "#b45309", fontSize: "13px" }}>
+            Keys older than 90 days should be revoked and replaced.
+          </p>
+        </div>
+        <button
+          style={{
+            background: "#d97706",
+            color: "#ffffff",
+            borderRadius: "4px",
+            padding: "6px 14px",
+            fontSize: "13px",
+            fontWeight: 600,
+          }}
+          onClick={() => setCreateOpen(true)}
+        >
+          Rotate now
+        </button>
+      </div>
       <div className="flex items-center justify-between">
         <h1 className="text-xl font-semibold font-fustat">API Keys</h1>
         <Dialog open={createOpen} onOpenChange={handleDialogClose}>
