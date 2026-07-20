@@ -172,7 +172,7 @@ export default function RequestsPage() {
     <div className="space-y-6">
       <div className="flex items-start justify-between gap-4">
         <div className="space-y-1">
-          <h1 className="text-xl font-semibold font-fustat">Requests</h1>
+          <h1 className="text-xl font-semibold font-fustat">Request Activity</h1>
           <p className="text-sm text-onSurface-default-secondary">
             Recent request logs from your self-hosted instance.
           </p>
